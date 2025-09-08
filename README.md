@@ -27,3 +27,27 @@ A python package to help in Extracting phase in our project
 - [ ] use DVC to keep track of data versioning 
 
 
+## to get setup
+
+1. download uv
+ 
+```bash
+pip install uv
+```
+
+2. run 
+```bash
+uv sync
+```
+
+3. to run any script 
+
+```bash
+uv run some_script.py
+```
+
+4. to add a depency 
+
+```bash 
+uv add some_lib
+```

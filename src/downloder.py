@@ -4,11 +4,11 @@ from typing import List
 
 class downloder:
     def __init__(self):
-        self.url:List[str] = []
-    
+        self.url: List[str] = []
+
     def set_url(self, url: List[str]):
         self.url = url
-    
+
     def add_url(self, url: str):
         self.url.append(url)
 
@@ -28,4 +28,6 @@ class downloder:
                 file.write(response.content)
             print(f"File downloaded successfully to {file_path}")
         else:
-            print(f"Failed to download file from {url}, status code: {response.status_code}")
+            print(
+                f"Failed to download file from {url}, status code: {response.status_code}"
+            )
