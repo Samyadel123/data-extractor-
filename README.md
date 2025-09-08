@@ -19,7 +19,7 @@ A python package to help in Extracting phase in our project
 
 ## TODO:
 
-- [ ] use google cloud to log the files 
+- [ ] use google drive to log the files 
 
 
 - [ ] use luige or airflow to make the process automated 
@@ -51,3 +51,4 @@ uv run some_script.py
 ```bash 
 uv add some_lib
 ```
+
